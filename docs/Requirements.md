@@ -11,10 +11,10 @@ Athena is a PCIe Zynq instrumentation platform for frequency response analysis c
 3. Athena shall follow the major architectural patterns needed to stay comparable to Zettbrett.
 4. Athena shall be mechanically compatible with insertion into a motherboard PCIe slot.
 5. Athena shall provide the hardware capability for later PCIe host integration, even if full software enablement is deferred.
-6. Athena shall use a `Zynq-7015` as the central programmable device unless a documented decision changes that baseline.
+6. Athena shall use a `Zynq-7020` as the central programmable device unless a documented decision changes that baseline.
 7. Athena shall include at least one `12-bit ADC` measurement input and one `12-bit DAC` stimulus output interfaced to the Zynq.
 8. Athena shall target converter performance that supports low-frequency Bode or frequency-response measurements with at least `20 kHz` measurable comfortably.
-9. Athena shall include `2 x Micron MT41K256M16TW-107` `DDR3L` devices, providing `1 GiB` total memory suitable for the Zynq-7015 platform architecture.
+9. Athena shall include `2 x Micron MT41K256M16TW-107` `DDR3L` devices, providing `1 GiB` total memory suitable for the Zynq-7020 platform architecture.
 10. Athena shall include `Winbond W25Q128JVEIQ` `16 MB QSPI flash` for nonvolatile boot or configuration storage.
 11. Athena shall include `SkyHigh S40FC004C1B2C00000` `4 GB eMMC` storage on board.
 12. Athena shall provide debug and bring-up access through an `FT2232H`-based `USB-UART` and `USB-JTAG` path presented on the backplane through a `USB Micro-B` connector, plus an auxiliary `JTAG` header.
@@ -26,7 +26,7 @@ Athena is a PCIe Zynq instrumentation platform for frequency response analysis c
 18. Athena shall define all major subsystems explicitly before fabrication:
    - power
    - PCIe edge connection and host-facing interface behavior
-   - Zynq-7015 processing and programmable logic usage
+   - Zynq-7020 processing and programmable logic usage
    - clocking and reset strategy
    - DDR3L memory interface
    - QSPI flash

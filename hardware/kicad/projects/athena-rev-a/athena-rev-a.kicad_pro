@@ -1,0 +1,8 @@
+{
+  "board": {
+    "filename": "athena-rev-a.kicad_pcb"
+  },
+  "sheets": [
+    ["root", "athena-rev-a.kicad_sch"]
+  ]
+}

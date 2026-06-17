@@ -12,7 +12,7 @@ The current system-level block diagram source is:
 
 ## Revision 1 Goal
 
-Athena Rev A is a `Zynq-7015`-centered PCIe instrumentation platform for frequency response analysis that:
+Athena Rev A is a `Zynq-7020`-centered PCIe instrumentation platform for frequency response analysis that:
 
 - plugs into a motherboard `PCIe` slot
 - provides the hardware foundation for later PCIe host integration and FRA automation
@@ -28,7 +28,7 @@ Athena Rev A is a `Zynq-7015`-centered PCIe instrumentation platform for frequen
   - mechanical insertion into a motherboard slot
   - slot power intake
   - physical and electrical provisions for later host integration and FRA control/status visibility
-- `Zynq-7015`
+- `Zynq-7020`
   - central processing and programmable logic device
   - PS used for boot, management, storage access, FRA orchestration, and debug-oriented software
   - PL used for timing-sensitive logic, ADC/DAC interfacing, sample movement, and later PCIe-related work
@@ -117,7 +117,7 @@ Recommended Rev A power assumptions:
 
 ## Zynq Baseline
 
-The `Zynq-7015` is the architectural anchor for Rev A.
+The `Zynq-7020` is the architectural anchor for Rev A.
 
 Expected responsibilities:
 

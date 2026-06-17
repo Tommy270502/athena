@@ -15,7 +15,7 @@ This document records concrete design decisions and keeps them separate from ope
 
 ### Platform
 
-- Central device: `Zynq-7015`
+- Central device: `Zynq-7020`
 - PCIe intent: real hardware capability now, fuller software enablement later
 - Primary instrument role: frequency response analysis using a generated stimulus and measured response path
 - Board form intent: motherboard `PCIe` slot insertion

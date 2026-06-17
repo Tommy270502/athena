@@ -22,13 +22,13 @@ The PCIe form factor is not just a packaging choice for Athena. The board is exp
 
 For the course scope, Athena should prioritize being a credible PCIe-capable FRA hardware platform over completing full host software support. The design should leave a clean path for later PCIe implementation work, but the first revision should not depend on finishing endpoint software or host drivers.
 
-## Zynq-7015 Center
+## Zynq-7020 Center
 
-Using a Zynq-7015 is a strong fit for the project because it gives Athena a meaningful programmable logic core, an embedded processing system, and a plausible path toward later PCIe host integration work. That also means clocking, power sequencing, configuration, boot mode, and debug access must be designed carefully from the start.
+Using a Zynq-7020 is a strong fit for the project because it gives Athena a meaningful programmable logic core, an embedded processing system, and a plausible path toward later PCIe host integration work. That also means clocking, power sequencing, configuration, boot mode, and debug access must be designed carefully from the start.
 
 ## Memory And Boot Foundation
 
-If Athena includes `2 x Micron MT41K256M16TW-107 DDR3L` devices (`1 GiB` total), `16 MB QSPI flash`, and `4 GB eMMC`, those are not side peripherals. They define bring-up order, boot options, routing complexity, power sequencing pressure, and board-level risk. In practice, this means memory and storage choices should stay conservative and well supported by existing Zynq-7015 reference material wherever possible.
+If Athena includes `2 x Micron MT41K256M16TW-107 DDR3L` devices (`1 GiB` total), `16 MB QSPI flash`, and `4 GB eMMC`, those are not side peripherals. They define bring-up order, boot options, routing complexity, power sequencing pressure, and board-level risk. In practice, this means memory and storage choices should stay conservative and well supported by existing Zynq-7020 reference material wherever possible.
 
 ## Debug Access
 

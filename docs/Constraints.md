@@ -18,7 +18,7 @@ Athena is intentionally constrained to remain very similar to Philip Salmony's Z
 2. The PCB form factor, edge geometry, and connector strategy must support insertion into a motherboard PCIe slot.
 3. The PCIe interface shall be treated as a real hardware capability with credible electrical and layout provisions, not as a decorative connector choice.
 4. Host-visible FRA peripherals exposed on the backplane side must be planned around realistic future host integration behavior, not only internal board convenience.
-5. The design shall center on a `Zynq-7015`, unless a later design decision explicitly changes that choice.
+5. The design shall center on a `Zynq-7020`, unless a later design decision explicitly changes that choice.
 6. The `DDR3L` interface shall assume `2 x Micron MT41K256M16TW-107` devices with `1 GiB` total capacity and must stay within a routing and validation complexity that is realistic for the course scope.
 7. The nonvolatile storage baseline shall assume `16 MB QSPI flash` and `4 GB eMMC`.
 8. `QSPI flash`, `eMMC`, and debug connectivity should be selected and wired in a way that supports reliable bring-up before higher-level feature work.

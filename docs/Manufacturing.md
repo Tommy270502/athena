@@ -8,7 +8,7 @@ This document captures the manufacturing assumptions that should be fixed before
 
 Athena Rev A is a mixed digital and modest mixed-signal FRA board with:
 
-- `Zynq-7015`
+- `Zynq-7020`
 - `2 x Micron MT41K256M16TW-107` `DDR3L` devices (`1 GiB` total)
 - `Winbond W25Q128JVEIQ` `16 MB QSPI flash`
 - `4 GB eMMC`
